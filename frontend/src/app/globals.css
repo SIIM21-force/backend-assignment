@@ -1,0 +1,33 @@
+:root {
+  --bg-main: #fcfcfc;
+  --bg-surface: #ffffff;
+  --text-main: #1d1d1f;
+  --text-secondary: #86868b;
+  --primary: #0071e3;
+  --primary-hover: #0077ed;
+  --border-light: #d2d2d7;
+  --border-focus: #0071e3;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.05), 0 4px 6px -2px rgba(0,0,0,0.03);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}

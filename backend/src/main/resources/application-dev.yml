@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    # Local fallback so we don't need environment variables locally
+    password: getaway
+
+jwt:
+  # Local fallback secret
+  secret: your-super-secret-jwt-key-change-this-in-production-at-least-32-characters
