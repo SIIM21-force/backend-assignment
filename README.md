@@ -36,7 +36,7 @@ A full-stack implementation representing a secure Task Management system.
    ```bash
    npm run dev
    ```
-4. Access the aesthetic visual UI at `http://localhost:3000`.
+4. Access the basic UI at `http://localhost:3000`.
 
 ---
 
