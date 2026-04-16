@@ -14,7 +14,7 @@ A full-stack implementation representing a secure Task Management system.
 1. Ensure you have PostgreSQL 10+ installed and running.
 2. Log into your command line (or PGAdmin) server:
    ```sql
-   CREATE DATABASE laptop_store;
+   CREATE DATABASE <user_defined_db_name>;
    ```
    *(No further script is required. Hibernate strictly oversees mapping generation).*
 
